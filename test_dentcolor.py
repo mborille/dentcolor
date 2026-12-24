@@ -9,10 +9,15 @@ A validacao externa contra colour-science so roda se o pacote estiver
 instalado (pip install colour-science). Sem ele, os demais testes rodam
 normalmente.
 """
+import json
 import math
 import os
+import pathlib
 import random
+import shutil
+import subprocess
 import sys
+import tempfile
 import unittest
 
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
@@ -176,6 +181,34 @@ class TestConversoes(unittest.TestCase):
         for ruim in ["#12345", "xyzxyz", "", "#GGGGGG"]:
             with self.assertRaises(ValueError):
                 hex_to_lab(ruim)
+
+
+class TestEquivalenciaJavaScript(unittest.TestCase):
+    """dentcolor.js precisa carregar e dar o mesmo resultado que dentcolor.py."""
+
+    @unittest.skipUnless(shutil.which("node"), "Node.js nao instalado")
+    def test_js_igual_ao_python(self):
+        random.seed(20261224)
+        pares = [
+            [[random.uniform(0, 100), random.uniform(-128, 127), random.uniform(-128, 127)] for _ in range(2)]
+            for _ in range(20000)
+        ]
+        modulo = pathlib.Path(__file__).resolve().with_name("dentcolor.js").read_text(encoding="utf-8")
+        programa = modulo + """
+import { readFileSync } from "node:fs";
+const pares = JSON.parse(readFileSync(0, "utf8"));
+console.log(JSON.stringify(pares.map(([p, q]) => [ciede2000(p, q), labToHex(p)])));
+"""
+        with tempfile.TemporaryDirectory() as pasta:
+            arquivo = pathlib.Path(pasta) / "prova.mjs"
+            arquivo.write_text(programa, encoding="utf-8")
+            saida = subprocess.run(
+                ["node", str(arquivo)], input=json.dumps(pares), capture_output=True, text=True
+            )
+        self.assertEqual(saida.returncode, 0, saida.stderr[-600:])
+        for (p, q), (de, cor) in zip(pares, json.loads(saida.stdout)):
+            self.assertAlmostEqual(de, ciede2000(p, q), places=9)
+            self.assertEqual(cor, lab_to_hex(p))
 
 
 class TestLimiares(unittest.TestCase):
