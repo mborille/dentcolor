@@ -4,9 +4,8 @@ title: "dentcolor"
 abstract: >-
   Implementação em código aberto de conversão CIELAB para sRGB e cálculo de
   diferença de cor CIEDE2000 (ΔE00), escrita para uso em odontologia estética.
-  As coordenadas da escala VITA embutidas no pacote provêm de fontes
-  secundárias e não foram verificadas contra documentação primária do
-  fabricante; ver README.
+  Fornece método, não dados: não acompanha tabela de coordenadas L*a*b* de
+  nenhuma escala de cor comercial; ver README.
 type: software
 license: MIT
 
