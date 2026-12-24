@@ -56,14 +56,17 @@ D65_2DEG = (95.047, 100.000, 108.883)
 _EPSILON = 216.0 / 24389.0   # (6/29)^3
 _KAPPA = 24389.0 / 27.0      # (29/3)^3
 
-#: Limiar de perceptibilidade 50:50 em odontologia, em unidades de dE00.
-#: FONTE A VERIFICAR ANTES DE PUBLICAR: Paravina et al., "Color difference
-#: thresholds in dentistry", J Esthet Restor Dent, 2015. Confirme o valor e a
-#: referencia completa no artigo original antes de citar.
+#: Limiares visuais 50:50 em odontologia, em unidades de dE00.
+#:
+#: Fonte: Paravina RD, Ghinea R, Herrera LJ, Bona AD, Igiel C, Linninger M,
+#: Sakai M, Takahashi H, Tashkandi E, Perez MdelM. Color difference
+#: thresholds in dentistry. J Esthet Restor Dent. 2015;27 Suppl 1:S1-9.
+#: doi:10.1111/jerd.12149 - PMID 25886208
+#:
+#: Determinados para ceramica monocromatica em cabine de visualizacao.
+#: Sao referencia de controle de qualidade, nao criterio clinico automatico:
+#: o estudo relata diferenca significativa entre grupos de observadores.
 PERCEPTIBILITY_THRESHOLD = 0.8
-
-#: Limiar de aceitabilidade 50:50 em odontologia, em unidades de dE00.
-#: MESMA RESSALVA DE FONTE acima.
 ACCEPTABILITY_THRESHOLD = 1.8
 
 
