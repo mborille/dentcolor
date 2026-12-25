@@ -2,7 +2,7 @@
 
 Implementação em código aberto de conversão **CIELAB ↔ sRGB** e cálculo de diferença de cor **CIEDE2000 (ΔE00)**, escrita para uso em odontologia restauradora e estética.
 
-Disponível em duas versões numericamente equivalentes: **Python** (`dentcolor.py`) e **JavaScript** (`dentcolor.js`).
+Disponível em duas versões numericamente equivalentes: **Python** (`dentcolor.py`) e **JavaScript** (`dentcolor.js`). Há também um pacote em **R**, na pasta [`r`](r), que acrescenta o índice de brancura para odontologia, o parâmetro de translucidez e os limiares publicados para os dois.
 
 O pacote alimenta o simulador de cor disponível em
 <https://www.lentedecontatodental.poa.br/simulador-de-cor/>
@@ -93,7 +93,7 @@ ORCID: [0009-0000-5422-207X](https://orcid.org/0009-0000-5422-207X)
 
 ## English summary
 
-Open-source implementation of **CIELAB ↔ sRGB** conversion and **CIEDE2000 (ΔE00)** colour difference, written for restorative and esthetic dentistry. Available in equivalent Python and JavaScript versions, with equivalence tests in [`test_dentcolor.py`](test_dentcolor.py).
+Open-source implementation of **CIELAB ↔ sRGB** conversion and **CIEDE2000 (ΔE00)** colour difference, written for restorative and esthetic dentistry. Available in equivalent Python and JavaScript versions, with equivalence tests in [`test_dentcolor.py`](test_dentcolor.py). An R package lives in [`r`](r) and adds the whiteness index for dentistry, the translucency parameter and their published thresholds.
 
 **Scope: this library provides method, not data.** It ships no L\*a\*b\* coordinate table for any commercial shade guide. Users must supply their own coordinates, measured with a spectrophotometer or drawn from a citable source. The expected format is defined in [`shade-table.schema.json`](shade-table.schema.json), with a worked example in [`exemplo-tabela.json`](exemplo-tabela.json).
 
