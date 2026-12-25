@@ -1,0 +1,30 @@
+Package: dentcolor
+Title: Color Science for Restorative and Esthetic Dentistry
+Version: 1.0.0
+Authors@R: person(c("Marcelo", "Barboza"), "Borille",
+    email = "drborille@gmail.com", role = c("aut", "cre", "cph"),
+    comment = c(ORCID = "0009-0000-5422-207X"))
+Description: Measures how far apart two tooth, ceramic or composite colors
+    are and says whether the difference can be seen. Implements the CIEDE2000
+    color difference as described by Sharma, Wu and Dalal (2005)
+    <doi:10.1002/col.20070>, conversions between CIELAB, CIE XYZ and sRGB, the
+    whiteness index for dentistry of Perez et al. (2016)
+    <doi:10.1016/j.dental.2015.12.008> and the translucency parameter. Results
+    can be classified against published perceptibility and acceptability
+    thresholds for color (Paravina et al. 2015) <doi:10.1111/jerd.12149>,
+    translucency (Salas et al. 2018) <doi:10.1016/j.dental.2018.05.001> and
+    whiteness (Perez et al. 2019) <doi:10.1016/j.dental.2018.11.022>. The
+    shades of a user-supplied table can be ranked by their distance to a target
+    color. The package provides methods, not data: it ships no coordinates of
+    any commercial shade guide.
+License: MIT + file LICENSE
+URL: https://www.lentedecontatodental.poa.br/simulador-de-cor/,
+    https://github.com/mborille/dentcolor
+BugReports: https://github.com/mborille/dentcolor/issues
+Encoding: UTF-8
+Language: en-US
+Depends: R (>= 3.5.0)
+Suggests: jsonlite, spelling, testthat (>= 3.1.5)
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.1
