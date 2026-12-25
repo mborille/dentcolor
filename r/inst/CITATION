@@ -1,0 +1,10 @@
+bibentry(
+  bibtype = "Misc",
+  title = "dentcolor: CIEDE2000 and CIELAB/sRGB conversions for restorative dentistry",
+  author = person(c("Marcelo", "Barboza"), "Borille", comment = c(ORCID = "0009-0000-5422-207X")),
+  year = "2026",
+  publisher = "figshare",
+  doi = "10.6084/m9.figshare.33087674",
+  url = "https://www.lentedecontatodental.poa.br/simulador-de-cor/",
+  header = "To cite dentcolor in publications use:"
+)
