@@ -33,3 +33,18 @@ keywords:
   - sRGB
 
 date-released: 2026-07-25
+references:
+  - type: article
+    status: preprint
+    title: "dentcolor: a dependency-free CIEDE2000 and CIELAB/sRGB reference implementation for restorative dentistry"
+    authors:
+      - family-names: Borille
+        given-names: Marcelo Barboza
+        orcid: "https://orcid.org/0009-0000-5422-207X"
+    year: 2026
+    doi: 10.5281/zenodo.25636730
+    url: "https://doi.org/10.5281/zenodo.25636730"
+    publisher:
+      name: Zenodo
+    license: CC-BY-4.0
+    notes: "Technical preprint describing this software; not peer reviewed."
