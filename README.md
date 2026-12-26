@@ -9,6 +9,14 @@ O pacote alimenta o simulador de cor disponível em
 
 ---
 
+## Documentação técnica e citação / Technical documentation and citation
+
+- **Página oficial / Official project page:** [Acessar / Open](https://www.lentedecontatodental.poa.br/dentcolor/)
+- **Preprint técnico / Technical preprint (Zenodo):** [DOI 10.5281/zenodo.25636730](https://doi.org/10.5281/zenodo.25636730)
+- **Software arquivado / Archived software (Figshare):** [DOI 10.6084/m9.figshare.33087674](https://doi.org/10.6084/m9.figshare.33087674)
+
+Use o DOI do software para citar o programa e o DOI do preprint para citar seu texto descritivo. O preprint está em acesso aberto (CC BY 4.0), não foi revisado por pares e não demonstra validação clínica.
+
 ## Escopo
 
 Esta biblioteca fornece **método, não dados.**
